@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------
+# MediaPilot public website — this repository is PUBLIC.
+# It must only ever contain the website. Never add application
+# code, credentials, databases, reports or production data.
+# ---------------------------------------------------------------
+
+# Dependencies and build output (built in an internal-disk workspace)
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+.eslintcache
+coverage/
+
+# Environment files and secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+credentials*.json
+client_secret*.json
+*token*.json
+youtube_client.json
+service-account*.json
+.npmrc
+.netrc
+
+# Databases and runtime data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.wal
+*.shm
+*.log
+logs/
+backups/
+
+# Private MediaPilot material must never enter this repository
+MediaPilot/
+documentation/
+backend/
+*.jsonl
+
+# macOS / exFAT metadata (AppleDouble sidecars are created on THUNDER)
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+$RECYCLE.BIN/
+System Volume Information/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
